@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="github-user-activity:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/github_user_activity_jar</output-path>
+    <root id="archive" name="github-user-activity.jar">
+      <element id="module-output" name="github-user-activity" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/gson-2.13.2.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
